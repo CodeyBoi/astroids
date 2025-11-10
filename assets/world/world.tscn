@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cn01ne7s1s2d0"]
+
+[ext_resource type="Script" uid="uid://datanx2ato1af" path="res://assets/world/world.gd" id="1_l57e8"]
+[ext_resource type="PackedScene" uid="uid://0m0e12fn0m1w" path="res://assets/player/player.tscn" id="2_88ng3"]
+
+[node name="World" type="Node2D"]
+script = ExtResource("1_l57e8")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0
+zoom = Vector2(2, 2)
+
+[node name="Entities" type="Node" parent="."]
+
+[node name="Player" parent="Entities" instance=ExtResource("2_88ng3")]
+position = Vector2(258, 175)
